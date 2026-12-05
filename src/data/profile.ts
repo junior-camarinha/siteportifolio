@@ -32,6 +32,9 @@ export const PROFILE = {
   since: '2022',
   avatarUrl: 'https://avatars.githubusercontent.com/u/67797173?v=4',
   githubUrl: 'https://github.com/junior-camarinha',
+  whatsappLabel: '(11) 95981-5454',
+  whatsappUrl:
+    'https://wa.me/5511959815454?text=Ol%C3%A1%20Junior%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.',
   publicReposCount: 4,
   followersCount: 4,
   followingCount: 4,

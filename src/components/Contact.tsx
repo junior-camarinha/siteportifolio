@@ -1,4 +1,4 @@
-import { MapPin, Send } from 'lucide-react';
+import { MapPin, MessageCircle, Send } from 'lucide-react';
 import { type FormEvent, useState } from 'react';
 import { PROFILE } from '../data/profile';
 import { GitHubIcon } from './GitHubIcon';
@@ -32,6 +32,25 @@ export function Contact() {
 
         <div className="grid md:grid-cols-5 gap-8 items-start">
           <div className="md:col-span-2 space-y-4">
+            <a
+              href={PROFILE.whatsappUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-4 rounded-2xl bg-[#111522] p-5 border border-[#1e2436] hover:border-cyan-400/50 transition-colors"
+            >
+              <div className="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-cyan-300">
+                <MessageCircle className="w-6 h-6" />
+              </div>
+              <div>
+                <span className="block text-xs text-slate-400 font-semibold uppercase">
+                  WhatsApp
+                </span>
+                <span className="text-white font-bold text-sm md:text-base">
+                  {PROFILE.whatsappLabel}
+                </span>
+              </div>
+            </a>
+
             <a
               href={PROFILE.githubUrl}
               target="_blank"
